@@ -1,9 +1,7 @@
 ---
-title: Hello, Welcome
-description: An introduction to using the note feature in Astro Cactus
-publishDate: "2024-10-14T11:23:00Z"
+title: "开工"
+description: "第一则笔记"
+publishDate: "2026-06-07T00:00:00Z"
 ---
 
-Hi, Hello. This is an example note feature included with Astro Cactus 🌵
-
-They're for shorter, more concise posts that you'd like to share. They generally don't include headings, but hey, it's entirely up to you!
+网站搭好了，先写点东西占个位。慢慢来。
